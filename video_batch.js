@@ -78,6 +78,7 @@ const the_videos = [
 
 async function generateBatch() {
     canvas.clear();
+    canvas.clearMoodboard();
 
     let config = JSON.parse(
         JSON.stringify(pipeline.configuration)
@@ -106,6 +107,9 @@ async function generateBatch() {
     // =============================
 
     for (const the_video of the_videos) {
+        canvas.clear();
+        canvas.clearMoodboard();
+
         const videoPrompt = the_video.value
 
         console.log("Generating" + the_video.label);
