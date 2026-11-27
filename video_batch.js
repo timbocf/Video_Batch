@@ -61,6 +61,18 @@ const the_videos = [
     {
         label: "15. The Glass Escape",
         value: "A small aquarium sits on a white pedestal in a dark museum. A fixed three-quarter view shows a silver fish facing the right wall of the tank and the empty air beyond it. The fish swims slowly through the intact glass, head first, with its tail still underwater for a moment. It keeps swimming in the air as the water stays inside the tank."
+    },
+    {
+        label: "The Last Quarter",
+        value: "A closed arcade at night, lit by a single violet neon tube.In a tight side view, a chrome ramp rises diagonally across the frame.A tarnished quarter balances on its edge against the underside of the ramp near the low end.The camera stays locked as the quarter slowly rolls uphill along the underside, hanging below the metal the whole way.The neon casts a thin purple highlight along its ridged edge."
+    },
+    {
+        label: "The Closed Wishbone",
+        value: "A locked overhead close - up of a white dinner plate on a red plaid tablecloth after Thanksgiving dinner.A single dry wishbone lies flat in the center, its two tips pointing toward the bottom of the frame.Warm pendant light casts a soft shadow beneath it.In one continuous shot, the two tips slowly curve inward until they touch and fuse, forming a closed loop of bone."
+    },
+    {
+        label: "The Mannequin’s Pulse",
+        value: "One continuous, locked close - up of a cream - colored department store mannequin in a Black Friday window display before dawn.Frame its chin, neck, and shoulders from the side.A cold display lamp grazes the glossy plastic, and a red sale placard sits out of focus behind it.The mannequin holds perfectly still as a small, rhythmic pulse becomes visible just beneath the plastic at the side of its throat."
     }
 ];
 
@@ -113,60 +125,3 @@ await function runBatch() {
 }
 
 runBatch();
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Daily Draw Things ExperimentThe Last Quarter
-
-A closed arcade at night, lit by a single violet neon tube.In a tight side view, a chrome ramp rises diagonally across the frame.A tarnished quarter balances on its edge against the underside of the ramp near the low end.The camera stays locked as the quarter slowly rolls uphill along the underside, hanging below the metal the whole way.The neon casts a thin purple highlight along its ridged edge.
-
-What to watch for.Track the point where the quarter meets the ramp.Its rim should stay in contact as it rolls uphill, with no visible gap.
-
-
-
-
-
-
-
-
-
-
-
-
-
-Daily Draw Things ExperimentThe Closed Wishbone
-
-A locked overhead close - up of a white dinner plate on a red plaid tablecloth after Thanksgiving dinner.A single dry wishbone lies flat in the center, its two tips pointing toward the bottom of the frame.Warm pendant light casts a soft shadow beneath it.In one continuous shot, the two tips slowly curve inward until they touch and fuse, forming a closed loop of bone.
-
-What to watch for.Follow the gap between the tips.It should narrow smoothly to a single point of contact before the bone fuses.
-
-
-
-
-
-
-
-
-
-
-
-
-
-Daily Draw Things ExperimentThe Mannequin’s Pulse
-
-One continuous, locked close - up of a cream - colored department store mannequin in a Black Friday window display before dawn.Frame its chin, neck, and shoulders from the side.A cold display lamp grazes the glossy plastic, and a red sale placard sits out of focus behind it.The mannequin holds perfectly still as a small, rhythmic pulse becomes visible just beneath the plastic at the side of its throat.
-
-Watch the lamp’s reflection on the neck.Does it shift with each pulse while the mannequin’s head stays still ?
-]
