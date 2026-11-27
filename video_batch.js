@@ -119,7 +119,7 @@ async function generateBatch() {
     }
 }
 
-await function runBatch() {
+async function runBatch() {
     await generateBatch();
     console.log("Batch finished!");
 }
